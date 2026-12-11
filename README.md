@@ -1,7 +1,4 @@
-# ProjectAI
-
-面向 AI 研究的 Python 项目模板：可安装包、实验脚本和应用入口分离。
-默认包名为 `projectai`，支持 Python 3.11 及以上版本。
+# Project template
 
 ## 快速开始
 
