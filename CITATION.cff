@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Please cite this software if you use it in your research."
+title: "ProjectAI (template; replace before publication)"
+type: software
+version: 0.1.0
+authors:
+  - name: "TODO: Replace with author name"
