@@ -28,7 +28,6 @@ Linux/macOS 将 `.venv\Scripts\python.exe` 换成 `.venv/bin/python`，
 | `src/projectai/utils/` | 少量跨模块工具 |
 | `scripts/` | 训练、评估和预处理的参数入口 |
 | `configs/` | 实验配置 |
-| `experiments/` | 论文基准、消融和绘图代码 |
 | `apps/` | 按需实现 Web 和桌面应用 |
 | `examples/` | 使用者示例 |
 | `tests/` | 自动化测试 |
@@ -36,7 +35,7 @@ Linux/macOS 将 `.venv\Scripts\python.exe` 换成 `.venv/bin/python`，
 | `data/` | 本地数据，已忽略，按需创建 |
 | `outputs/` | 权重、日志和运行结果，已忽略，按需创建 |
 
-`scripts/`、`experiments/` 和 `apps/` 调用 `projectai`；包内代码不反向导入这些目录。
+`scripts/` 和 `apps/` 调用 `projectai`；包内代码不反向导入这些目录。
 不要通过修改 `sys.path` 导入源码，先安装项目。
 
 ## 实现自己的任务
